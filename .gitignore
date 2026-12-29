@@ -1,0 +1,5 @@
+# intermedios: se regeneran con montar.py
+__pycache__/
+out/
+f_*.png
+t.png
